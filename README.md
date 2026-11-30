@@ -5,6 +5,8 @@ A mobile UX prototype exploring structured, low-friction ways to triage, scan, a
 - **Live prototype:** https://wapp.hovavnuriel.com
 - **Case study:** https://www.hovavnuriel.com/thoughts/reply-smarter-to-whatsapp-voice-notes
 
+![Smart Voice Replies Prototype Preview](docs/preview.gif)
+
 ## Key UX & prototype notes
 
 - **Voice-note friction:** voice notes in busy group chats are slow to scan, hard to reference, and awkward to answer. You have to listen before you know whether a note matters.
@@ -16,7 +18,7 @@ A mobile UX prototype exploring structured, low-friction ways to triage, scan, a
 ```
 src/      React + TypeScript app (components, data, types, utils)
 public/   Static assets
-docs/     Documentation assets (add preview.gif / preview.png here)
+docs/     Documentation assets
 ```
 
 Built with React 19, Vite, Tailwind CSS, and TypeScript.
