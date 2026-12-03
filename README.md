@@ -31,3 +31,7 @@ npm run dev      # start the dev server
 npm run build    # type-check and build to dist/
 npm run preview  # preview the production build
 ```
+
+---
+
+Designed and built by [Hovav Nuriel](https://www.hovavnuriel.com), Head of Product Design · [Case study](https://www.hovavnuriel.com/thoughts/reply-smarter-to-whatsapp-voice-notes) · [LinkedIn](https://www.linkedin.com/in/hovav/)
