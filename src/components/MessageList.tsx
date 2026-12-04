@@ -30,7 +30,16 @@ export const MessageList: React.FC<MessageListProps> = ({
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    scrollEndRef.current?.scrollIntoView({ behavior: 'smooth' });
+    // Scroll only the chat's own scroll area. scrollIntoView would also scroll
+    // the page that embeds this prototype (hovavnuriel.com), pulling readers
+    // back to the demo every time a message arrives.
+    let el: HTMLElement | null = scrollEndRef.current?.parentElement ?? null;
+    while (el && el !== document.body) {
+      const oy = getComputedStyle(el).overflowY;
+      if ((oy === 'auto' || oy === 'scroll') && el.scrollHeight > el.clientHeight) break;
+      el = el.parentElement;
+    }
+    if (el && el !== document.body) el.scrollTo({ top: el.scrollHeight, behavior: 'smooth' });
   }, [messages, typingStatus]);
 
   return (

@@ -36,7 +36,8 @@ export function App() {
   const [isAudioRecorderOpen, setIsAudioRecorderOpen] = useState(false);
   const [isFeedbackOpen, setIsFeedbackOpen] = useState(false);
   const [isInfoOpen, setIsInfoOpen] = useState(false);
-  const [soundEnabled, setSoundEnabled] = useState(true);
+  // Muted by default: sound effects start only when the user turns them on.
+  const [soundEnabled, setSoundEnabled] = useState(false);
 
   // Script runner timer
   const scriptTimeoutRef = useRef<NodeJS.Timeout | null>(null);

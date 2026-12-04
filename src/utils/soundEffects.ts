@@ -2,7 +2,7 @@
 
 class SoundEffects {
   private ctx: AudioContext | null = null;
-  public enabled: boolean = true;
+  public enabled: boolean = false; // muted by default
 
   private getContext(): AudioContext | null {
     if (typeof window === 'undefined') return null;
